@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=200&section=header&text=Paul%20Henry%20Dacalan&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Product%20Manager%20%7C%20Software%20Engineer%20%7C%20Web3%20Builder&descAlignY=58&descSize=18" alt="header" />
 
 <!-- TYPING -->
-<a href="https://pauldacalan.vercel.app/">
+<a href="https://pauldacalan.dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Product+Manager+%2F+Project+%26+Tech+Lead;Full-Stack+Developer+%2B+Web3+Builder;BS+CS+(Software+Engineering)+%40+FEU+Tech+'27;Stellar+Philippines+Ambassador;Shipping+user-centric+products+under+deadline" alt="typing" />
 </a>
 
@@ -18,7 +18,7 @@
 
 <!-- NAV -->
 <p>
-  <a href="https://pauldacalan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://pauldacalan.dev"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="./public/RECRUITER.md"><img src="https://img.shields.io/badge/Recruiter%20Brief-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Recruiter Brief" /></a>
   <a href="./public/PROOF.md"><img src="https://img.shields.io/badge/Proof-16A34A?style=for-the-badge&logo=verifiedicon&logoColor=white" alt="Proof" /></a>
   <a href="./public/STACK.md"><img src="https://img.shields.io/badge/Stack-0D1117?style=for-the-badge&logo=stackshare&logoColor=white" alt="Stack" /></a>
@@ -35,11 +35,12 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 - 🔭  **Building BackTrack** — leading a 4-person team on a CI/CD automated rollback system that detects deployment anomalies in Docker & Kubernetes via Time Series Decomposition + Latent Semantic Indexing *(undergrad thesis · Project Manager)*
 - 💼  **Product side** — roadmaps, scope prioritization, and design–feasibility alignment under hackathon-tight constraints, measured against Agile/Scrum, DORA, and ISO/IEC 25010
 - 🛠️  **Engineering side** — high-performance full-stack web platforms & mobile-first PWAs in React, TypeScript, and Node.js, plus cloud-powered automation workflows
+- 📱  **Native & games** — iPhone and Mac apps in Swift/SwiftUI (Fridgely, Reel Kit, Dynamic Island for Mac), Roblox games in Luau (Bomb Tag, Pickleball Tambayan), 3D assets in Blender
 - ⛓️  **Web3** — Stellar/Soroban smart contracts in Rust: gasless escrow (PalengkePay), on-chain credential anchoring (VeracityLink), DeFi primitives (ScoutGrid)
-- 🏆  **6x hackathon placements** — 1st Runner Up @ UPSoComsci Hack It Up 2026, Track C Champion @ InnOlympics 2026, plus Stellar Unitour, NASA & IBM finals
+- 🏆  **13 hackathon & app-competition placements** — Champion @ PJDSC 2026, Overall Champion @ n8n Hack with the Flow Buildathon, 1st Overall in the Philippines @ Stellar APAC Hackathon, Track C Champion @ InnOlympics 2026, plus NASA & IBM finals
 - 🌐  **Communities** — Stellar Philippines Ambassador · AWS User Group e:Novators PH (Committee) · WorkFlow PH / AWS Cloud Club PH (DevTeam) · FEU Tech ACM (Director for Sports)
 - 🎓  **CCSMA Dean's Lister** — Gold (Jul 2025), Bronze (Apr 2025)
-- 💬  Ask me about **Stellar · Soroban · Rust · React · tRPC**
+- 💬  Ask me about **Stellar · Soroban · Rust · React · Swift · Luau**
 - ⚡  Mindset: *do what it takes*
 
 > **BackTrack (thesis · Project Manager)** — led a 4-member team building a CI/CD automated rollback system that detects deployment anomalies in Docker & Kubernetes via Time Series Decomposition (TSD) and Latent Semantic Indexing (LSI). Drove research-grade results: **94.35% F1-score** across 8 apps / 31 services, **71.85s avg MTTR** (below DORA's elite benchmark), and a **4.68/5 ISO/IEC 25010** quality score from IT experts and developers.
@@ -52,10 +53,13 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau%20(Lua)-000080?style=for-the-badge&logo=lua&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -63,14 +67,26 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
 
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
 
 ![Stellar](https://img.shields.io/badge/Stellar%20(Soroban)-7D00FF?style=for-the-badge&logo=stellar&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
@@ -83,13 +99,42 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 <table width="100%">
   <tr>
     <td align="center" width="33%">
-      <a href="https://palengke-pay.vercel.app">
+      <a href="https://epilag.vercel.app/">
+        <img src="./public/demos/epilag.webp" width="100%" alt="EpiLag-PH" />
+      </a>
+      <br><b><a href="https://epilag.vercel.app/">EpiLag-PH</a></b>
+      <br><sub>Forecasts dengue cases 2 to 8 weeks ahead for Philippine regions and provinces, with a 3D map and action planner.</sub>
+      <br><sub>🏆 Champion — PJDSC 2026</sub>
+      <br><sub><a href="https://epilag.vercel.app/">Live ↗</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Seedlign/eventflow-n8n">
+        <img src="./public/demos/eventflow.webp" width="100%" alt="EventFlow" />
+      </a>
+      <br><b><a href="https://github.com/Seedlign/eventflow-n8n">EventFlow</a></b>
+      <br><sub>One n8n pipeline for an event's whole lifecycle: register, check in, certify.</sub>
+      <br><sub>🏆 Overall Champion — n8n Buildathon 2026</sub>
+      <br><sub><a href="https://github.com/Seedlign/eventflow-n8n">Code ↗</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.roblox.com/games/118456404845567/Bomb-Tag-Pass-It-On">
+        <img src="./public/demos/bombtag.webp" width="100%" alt="Bomb Tag: Pass It On!" />
+      </a>
+      <br><b><a href="https://www.roblox.com/games/118456404845567/Bomb-Tag-Pass-It-On">Bomb Tag: Pass It On!</a></b>
+      <br><sub>Live Roblox party game for 2–8 players. Server-authoritative, with the whole arena generated in code.</sub>
+      <br><sub>🎮 Luau · Rojo</sub>
+      <br><sub><a href="https://www.roblox.com/games/118456404845567/Bomb-Tag-Pass-It-On">Play ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://palengkepay.com">
         <img src="./public/demos/palengkepay.gif" width="100%" alt="PalengkePay" />
       </a>
-      <br><b><a href="https://palengke-pay.vercel.app">PalengkePay</a></b>
+      <br><b><a href="https://palengkepay.com">PalengkePay</a></b>
       <br><sub>Stellar micropayment dApp + on-chain BNPL for PH market vendors. Gasless txns, Rust (Soroban) escrow.</sub>
-      <br><sub>🥈 1st Runner Up — UPSoComsci Hack It Up 2026</sub>
-      <br><sub><a href="https://palengke-pay.vercel.app">Live ↗</a> · <a href="https://github.com/polsalarm/PalengkePay">Code ↗</a></sub>
+      <br><sub>🏆 1st Overall, Philippines — Stellar APAC Hackathon 2026</sub>
+      <br><sub><a href="https://palengkepay.com">Live ↗</a> · <a href="https://github.com/polsalarm/PalengkePay-Pro">Code ↗</a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://veracity-link.vercel.app">
@@ -146,7 +191,7 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=F7B500&center=true&vCenter=true&width=760&lines=1st+Runner+Up+-+UPSoComsci+Hack+It+Up+2026;1st+Runner+Up+-+Agora+Hackathon+PH+2026;Track+C+Champion+-+InnOlympics+2026;1st+Runner-Up+-+Stellar+Unitour+Bootcamp;Top+10+Finalist+-+Build+the+Future+of+Finance+2026;Finalist+-+NASA+%26+IBM+Hackathons+2025" alt="hackathon wins" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=F7B500&center=true&vCenter=true&width=760&lines=Champion+-+PJDSC+2026;Overall+Champion+-+n8n+Hack+with+the+Flow+Buildathon;1st+Overall+Philippines+-+Stellar+APAC+Hackathon;1st+Place+Overall+-+Shipaton+Manila+2026;TechSprint+Champion+-+FEU+Tech+ACM;1st+Runner+Up+-+UPSoComsci+Hack+It+Up+2026;1st+Runner+Up+-+Agora+Hackathon+PH+2026;Track+C+Champion+-+InnOlympics+2026;1st+Runner-Up+-+Stellar+Unitour+Bootcamp;Top+10+Finalist+-+Build+the+Future+of+Finance+2026;Finalist+-+NASA+%26+IBM+Hackathons+2025" alt="hackathon wins" />
 
 </div>
 
@@ -157,10 +202,18 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 
 | Placement | Event | Project | Role | Stack |
 |-----------|-------|---------|------|-------|
+| 🏆 **Champion** | Philippine Junior Data Science Challenge (PJDSC) 2026 | **EpiLag-PH** | Software Engineer | Machine learning, forecasting, 3D maps |
+| 🏆 **Overall Champion** | Hack with the Flow: n8n Buildathon, PH Startup Week 2026 | **EventFlow** | Team member | n8n, Google Sheets, Gmail, Notion, Node.js |
+| 🏆 **1st Overall, Philippines** | Stellar APAC Hackathon (Top 10 PH Grand Finalists); 5th at regionals, Payment and Consumer Applications | **PalengkePay** | Project & Tech Lead | Stellar, Rust (Soroban), React 19, TS, Tailwind |
+| 🏆 **1st Place Overall** | Shipaton Manila 2026 | **KYA — Know Your Alarm** | Co-developer | FlutterFlow, Flutter, Dart |
+| 🏆 **TechSprint Champion** | FEU Tech ACM Hackathon 2026 | **Gabay** | Full Stack Developer | React 19, Vite, Three.js, IndexedDB, Gemini |
 | 🥈 **1st Runner Up** | UPSoComsci Hack It Up 2026 | **PalengkePay** | Project & Tech Lead | Stellar, Rust (Soroban), React 19, TS, Tailwind |
 | 🥈 **1st Runner Up** | Agora Hackathon PH 2026 — Build Next-Gen AI Sales Agent | **Ka Asenso** | Builder | Voice-commerce, AI sales agent, Web |
 | 🏆 **Track C Champion** | InnOlympics Hackathon 2026 | **NegosyoNav** | Tech Lead | React 19, TS, tRPC, Firebase, Node.js, Gemini AI |
 | 🥈 **1st Runner-Up** | Stellar Unitour Bootcamp | **VeracityLink** | Project & Tech Lead | Stellar, Rust (Soroban), React, Vite, Tailwind |
+| 🥈 **1st Runner-Up** | Zero Vector Philippines Stage 0 (12-hour problem validation) | Team KitaKita | — | — |
+| 🥉 **Best in Pitching · 3rd Overall** | AppCon 2026 | **Paperazzi** | Team member | Flutter, Dart, OCR, Vision AI |
+| 🚀 **Top 5 Finalist** | Codex UX+AI Hackathon | **Arbiter** | — | Multi-agent security alert triage |
 | 🚀 **Top 10 Finalist** | Build the Future of Finance (May 2026) | **PalengkePay Pro** | Project & Tech Lead | Stellar **Mainnet**, Rust (Soroban), React 19, Vite, TS, Tailwind v4 |
 | 🚀 **Finalist** | NASA Hackathon 2025 | **RAIN-RAIN-GO-AWAY** | Project & Tech Lead | Python, MERRA-2 dataset, PHP, CSS |
 | 🚀 **Finalist** | IBM Hackathon 2025 | **NeoTerritory: Dynasty Tracker** | Project & Tech Lead | Python, TypeScript, JS, CSS |
@@ -237,7 +290,7 @@ Aspiring **Product Manager** & **Software Engineer**, currently a CS student at 
 <a href="https://x.com/">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
-<a href="https://pauldacalan.vercel.app/">
+<a href="https://pauldacalan.dev">
   <img src="https://img.shields.io/badge/Portfolio%20%2F%20Resume-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 
